@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ProStore - Modern Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>🛍️ ProStore</h2>
+  <ul>
+    <li onclick="showPage('dashboard')">🏠 Dashboard</li>
+    <li onclick="showPage('products')">🛒 Products</li>
+    <li onclick="goCart()">🧺 Cart <span id="cartBadge">0</span></li>
+    <li onclick="showPage('orders')">📦 Orders</li>
+    <li onclick="showPage('profile')">👤 Profile</li>
+    <li onclick="logout()">🚪 Logout</li>
+  </ul>
+</div>
+
+<div class="main">
+
+<div id="dashboard" class="page">
+  <h1>🎯 Welcome to ProStore</h1>
+  <div id="userInfo" style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 15px; margin: 20px 0;"></div>
+  <div style="margin-top: 30px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+    <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 20px; min-width: 180px; cursor: pointer;" onclick="showPage('products')">
+      <h3>🛍️ Shop Now</h3>
+      <p>Browse our collection</p>
+    </div>
+    <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 20px; min-width: 180px; cursor: pointer;" onclick="showPage('orders')">
+      <h3>📦 Orders</h3>
+      <p>View order history</p>
+    </div>
+    <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 20px; min-width: 180px; cursor: pointer;" onclick="goCart()">
+      <h3>🛒 Cart</h3>
+      <p>Check your items</p>
+    </div>
+  </div>
+</div>
+
+<div id="products" class="page" style="display:none;">
+  <h1>✨ Our Products</h1>
+  <input id="search" placeholder="🔍 Search products..." onkeyup="searchProduct()">
+  <div id="productList" class="grid"></div>
+</div>
+
+<div id="orders" class="page" style="display:none;">
+  <h1>📦 My Orders</h1>
+  <div id="ordersList" style="margin-top: 30px;"></div>
+</div>
+
+<div id="profile" class="page" style="display:none;">
+  <h1>👤 My Profile</h1>
+  <div id="profileInfo" style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 20px;"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

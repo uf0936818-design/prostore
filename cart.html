@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cart - ProStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+  <h1>🛒 Your Cart</h1>
+
+  <div id="cartItems"></div>
+  <h2 id="total"></h2>
+
+  <!-- SUBMIT BUTTONS -->
+  <div style="display: flex; gap: 15px; margin-top: 20px;">
+    <button onclick="checkout()" style="background: linear-gradient(135deg, #11998e, #38ef7d);">✅ Submit Order</button>
+    <button onclick="goHome()">← Back to Shop</button>
+  </div>
+</div>
+
+<div id="popup" class="popup">Done</div>
+
+<script src="script.js"></script>
+</body>
+</html>
